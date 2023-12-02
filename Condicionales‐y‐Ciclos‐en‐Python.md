@@ -40,5 +40,5 @@ En Python, las estructuras de control de flujo, como los condicionales y los cic
 Estas estructuras de control son esenciales para construir programas lógicos y eficientes en Python, permitiendo la ejecución de diferentes bloques de código según condiciones específicas y la repetición controlada de instrucciones
 
 ### Bibliografia
-https://apuntes.de/python/estructuras-de-control-condicionales-y-bucles-en-python/#gsc.tab=0
-https://docs.python.org/es/3/search.html?q=ingreso+de+datos 
+Losapuntesde. (2023, 17 octubre). Estructuras de control: condicionales y bucles en Python. Apuntes de Programador. https://apuntes.de/python/estructuras-de-control-condicionales-y-bucles-en-python/#gsc.tab=0
+Búsqueda — Documentación de Python - 3.12.0. (s. f.). https://docs.python.org/es/3/search.html?q=ingreso+de+datos
