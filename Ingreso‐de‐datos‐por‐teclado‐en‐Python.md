@@ -20,3 +20,10 @@ print(f"El número ingresado es: {numero_decimal}")
 
 ### Consideraciones:
 La función input() siempre devuelve una cadena, por lo que es necesario convertir a otros tipos según sea necesario.
+### Bibliografia
+Búsqueda — Documentación de Python - 3.12.0. (s. f.). https://docs.python.org/es/3/search.html?q=ingreso+de+datos
+
+¿Cómo ingresar datos por teclado en Phyton? (s. f.). Stack Overflow en español. https://es.stackoverflow.com/questions/454240/c%C3%B3mo-ingresar-datos-por-teclado-en-phyton
+
+Entrada por teclado: input(). Python. Bartolomé Sintes Marco. www.mclibre.org. (s. f.). https://www.mclibre.org/consultar/python/lecciones/python-entrada-teclado.html
+
