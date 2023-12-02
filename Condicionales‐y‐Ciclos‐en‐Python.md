@@ -41,4 +41,5 @@ Estas estructuras de control son esenciales para construir programas lógicos y 
 
 ### Bibliografia
 Losapuntesde. (2023, 17 octubre). Estructuras de control: condicionales y bucles en Python. Apuntes de Programador. https://apuntes.de/python/estructuras-de-control-condicionales-y-bucles-en-python/#gsc.tab=0
+
 Búsqueda — Documentación de Python - 3.12.0. (s. f.). https://docs.python.org/es/3/search.html?q=ingreso+de+datos
