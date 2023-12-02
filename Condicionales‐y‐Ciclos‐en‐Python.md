@@ -38,3 +38,7 @@ En Python, las estructuras de control de flujo, como los condicionales y los cic
 - Los bucles for son útiles para iterar sobre secuencias como listas o rangos
 
 Estas estructuras de control son esenciales para construir programas lógicos y eficientes en Python, permitiendo la ejecución de diferentes bloques de código según condiciones específicas y la repetición controlada de instrucciones
+
+### Bibliografia
+https://apuntes.de/python/estructuras-de-control-condicionales-y-bucles-en-python/#gsc.tab=0
+https://docs.python.org/es/3/search.html?q=ingreso+de+datos 
